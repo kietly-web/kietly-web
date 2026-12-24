@@ -55,11 +55,11 @@ const kiet = {
 
 ## ⚡ Recently shipped
 
+- 🟣 <a href="https://github.com/kietly-web/seller-business-advisor/pull/40"><code>SA-404</code> stop the nightly LLM eval</a> <sub>· seller-business-advisor · 24 Dec 2026</sub>
 - 🟣 <a href="https://github.com/kietly-web/engagement-tool/pull/24"><code>ET-30</code> Plan a read-only mirror of native YouTube polls</a> <sub>· engagement-tool · 26 Nov 2026</sub>
 - 🟣 <a href="https://github.com/kietly-web/engagement-tool/pull/23"><code>ET-29</code> Let creators customise points, command words, colours and overlay text</a> <sub>· engagement-tool · 26 Nov 2026</sub>
 - 🟣 <a href="https://github.com/kietly-web/engagement-tool/pull/22"><code>ET-27</code> Lay out the dashboard like a launcher with sidebar pages</a> <sub>· engagement-tool · 26 Nov 2026</sub>
 - 🟣 <a href="https://github.com/kietly-web/engagement-tool/pull/20"><code>ET-24</code> Plan boss raid and shared pet games</a> <sub>· engagement-tool · 18 Nov 2026</sub>
-- 🟣 <a href="https://github.com/kietly-web/engagement-tool/pull/17"><code>ET-23</code> Add one-step OBS setup with a single scene link</a> <sub>· engagement-tool · 12 Nov 2026</sub>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kietly-web/kietly-web/output/snake-dark.svg"><img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kietly-web/kietly-web/output/snake-light.svg" width="100%"></picture>
